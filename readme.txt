@@ -2,9 +2,9 @@
 Contributors: pratiklondhe
 Tags: options, settings, rollback, revisions, history
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,6 +47,9 @@ Yes, run `wp pratiks-options-revisions rollback <id>` using WP-CLI.
 2. Unified visual diff modal showing previous and new option values.
 
 == Changelog ==
+
+= 1.0.1 =
+* Update Tested up to header for WordPress 7.2 compatibility.
 
 = 1.0.0 =
 * Initial release on WordPress.org.
